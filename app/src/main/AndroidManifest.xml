@@ -13,25 +13,13 @@
         android:theme="@style/Theme.Scientia"
         tools:targetApi="31">
         <activity
+            android:name=".TelaBarraFixa_User"
+            android:exported="false" />
+        <activity
             android:name=".TelaBarraFixa_Adm"
             android:exported="false" />
         <activity
             android:name=".TelaDescLivroAvaliacoes_User"
-            android:exported="false" />
-        <activity
-            android:name=".TelaHistoricoLivros_User"
-            android:exported="false" />
-        <activity
-            android:name=".TelaLivroBarraPesquisa_User"
-            android:exported="false" />
-        <activity
-            android:name=".TelaChat_User"
-            android:exported="false" />
-        <activity
-            android:name=".TelaDescEmpAberto_User"
-            android:exported="false" />
-        <activity
-            android:name=".TelaAvaliacoes_User"
             android:exported="false" />
         <activity
             android:name=".TelaCadastro_User"
@@ -50,15 +38,6 @@
             android:exported="false" />
         <activity
             android:name=".TelaMenu_User"
-            android:exported="true" />
-        <activity
-            android:name=".TelaVisualizarEventos_User"
-            android:exported="true" />
-        <activity
-            android:name=".TelaEventos_User"
-            android:exported="true" />
-        <activity
-            android:name=".TelaPerfil_User"
             android:exported="true" />
         <activity
             android:name=".TelaAdicionarEvento_Adm"
